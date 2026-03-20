@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 250" width="100%" height="100%">
+    <!-- Fondo Circular Blanco -->
+    <circle cx="125" cy="125" r="120" fill="#FFFFFF"></circle>
+
+    <!-- Círculos exteriores -->
+    <circle cx="125" cy="125" r="115" fill="none" stroke="#292524" stroke-width="4"></circle>
+    <circle cx="125" cy="125" r="105" fill="none" stroke="#292524" stroke-width="1" stroke-dasharray="4 4"></circle>
+    
+    <!-- Texto Curvo Superior -->
+    <path id="curve-top" d="M 40 125 A 85 85 0 0 1 210 125" fill="none"></path>
+    <text font-family="'Cinzel', serif" font-weight="700" font-size="22" fill="#292524" letter-spacing="2">
+        <textPath href="#curve-top" startOffset="50%" text-anchor="middle">PABLO GARCIA</textPath>
+    </text>
+
+    <!-- Icono Central (Tijeras) -->
+    <g stroke="#292524" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" transform="translate(95, 100) scale(1.5)">
+        <circle cx="6" cy="22" r="3"></circle>
+        <circle cx="22" cy="22" r="3"></circle>
+        <line x1="28" y1="2" x2="8.5" y2="19.5"></line>
+        <line x1="19.5" y1="19.5" x2="0" y2="2"></line>
+        <line x1="14" y1="14" x2="16" y2="16"></line>
+    </g>
+
+    <!-- Texto Inferior -->
+    <text x="125" y="195" font-family="'Montserrat', sans-serif" font-weight="700" font-size="14" fill="#292524" letter-spacing="4" text-anchor="middle">PELUQUERIA</text>
+</svg>
